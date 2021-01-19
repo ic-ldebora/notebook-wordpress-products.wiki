@@ -38,9 +38,12 @@ Verify that:
 ## Recommended plugins:
 - Contact Form 7 ([https://wordpress.org/plugins/contact-form-7/](https://wordpress.org/plugins/contact-form-7/)).
   > Can manage multiple contact forms, plus you can customize the form and the mail contents flexibly with simple markup. The form supports Ajax-powered submitting, CAPTCHA, Akismet spam filtering and so on.
+
 - Contact Form 7 Database Addon – CFDB7 ([https://wordpress.org/plugins/contact-form-cfdb7/](https://wordpress.org/plugins/contact-form-cfdb7/)).
   > Saves Contact Form 7 submissions to your WordPress database. Export the data to a CSV file.
+
 - Wordfence Security – Firewall & Malware Scan ([https://wordpress.org/plugins/wordfence/](https://wordpress.org/plugins/wordfence/)).
   > Includes an endpoint firewall and malware scanner that were built from the ground up to protect WordPress.
+
 - Yoast SEO ([https://wordpress.org/plugins/wordpress-seo/](https://wordpress.org/plugins/wordpress-seo/)).
   > A search engine optimization (SEO) plug-in
