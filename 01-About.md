@@ -1,0 +1,1 @@
+Notes about a practical WordPress course.
