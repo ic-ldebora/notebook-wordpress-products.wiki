@@ -1,1 +1,1 @@
-Welcome to the notebook-wordpress-products wiki!
+Notes about a practical WordPress course.
