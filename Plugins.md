@@ -1,4 +1,4 @@
-## What are plugins?
+## What are?
 - They are components that extends the functionalities or modify the views of the site.
 - They have to be installed and will only work when they are activated.
 - There are free (GPL) and paid plugins.
