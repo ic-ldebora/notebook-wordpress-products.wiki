@@ -1,1 +1,1 @@
-Notes about a practical WordPress course.
+Notes taken on a practical WordPress course.
