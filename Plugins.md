@@ -13,7 +13,7 @@ Verify that:
 ## Where to find them?
 [wordpress.org](https://wordpress.org/) has a repository that can be accessed both, from the browser and from the WordPress administrator.
 
-## Plugins installation
+## Installation
 
 ### From the WordPress administrator
   1. Click the `Plugins / Add New` option.
