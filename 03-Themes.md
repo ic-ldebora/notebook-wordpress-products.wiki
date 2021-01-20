@@ -1,7 +1,7 @@
 ## What they are
 Are the file structures that generates the views in the browser.
 
-## Files
+## Files that compose it
 - `index.php` All the generated views will take it by default.
 - `style.css` In addition to contain the styles, it also contains the template data (name, creator, license, etc.).
 - `front-page.php` Contains the layout of the front page.
